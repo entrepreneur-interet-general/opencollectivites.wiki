@@ -3,9 +3,8 @@ Ce document décrit la procédure intégrale d'installation d'Open Collectivité
 
 ## Paramétrage initial du serveur
 - Installer les paquets de base
-    - `sudo apt install python3-dev postgresql libpq-dev`
+    - `sudo apt install python3-dev postgresql libpq-dev postgis postgresql-10-postgis-2.4` 
     - `python3 -m pip install pipenv`
-- [Installer Postgresql et Postgis](https://computingforgeeks.com/how-to-install-postgis-on-ubuntu-debian/)
 
 ## Installer la base Aspic
 - Cf documentation dédiée
