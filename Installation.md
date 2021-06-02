@@ -7,10 +7,7 @@ Ce document décrit la procédure intégrale d'installation d'Open Collectivité
     - `python3 -m pip install pipenv`
 
 ## Installer la base Aspic
-- Cf documentation dédiée
+- Cf documentation interne dédiée
 
-## Installer le backend
+## Installer le site
 - Cf. [documentation d'installation du backend](https://github.com/entrepreneur-interet-general/opencollectivites/blob/main/README.md)
-
-## Installer le frontend
-- Cf. [documentation d'installtion du frontend](https://github.com/entrepreneur-interet-general/opencollectivites-front)
